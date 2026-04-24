@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejike's Command Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        * { font-family: 'Inter', sans-serif; }
+        .connected { background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%); }
+        .connecting { background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); }
+        .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -15px rgba(0,0,0,0.15); }
+        .pulse-dot { animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+    </style>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    
+    <!-- Header -->
+    <nav class="bg-slate-800 border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 connected rounded-lg flex items-center justify-center">
+                        <i data-lucide="zap" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-xl">Ejike's Command Center</div>
+                        <div class="text-slate-400 text-sm">All systems connected</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 bg-green-500/20 px-4 py-2 rounded-full">
+                    <span class="w-2 h-2 bg-green-400 rounded-full pulse-dot"></span>
+                    <span class="text-green-400 text-sm font-medium">All Online</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 py-8">
+        
+        <!-- Status Overview -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+            <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                <div class="text-3xl font-bold text-green-400">5/5</div>
+                <div class="text-slate-400 text-sm">Social Platforms</div>
+            </div>
+            <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                <div class="text-3xl font-bold text-green-400">2/2</div>
+                <div class="text-slate-400 text-sm">Email Accounts</div>
+            </div>
+            <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                <div class="text-3xl font-bold text-green-400">1</div>
+                <div class="text-slate-400 text-sm">eBay Store</div>
+            </div>
+            <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                <div class="text-3xl font-bold text-blue-400">8</div>
+                <div class="text-slate-400 text-sm">Active Websites</div>
+            </div>
+        </div>
+
+        <!-- Connected Platforms -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            
+            <!-- Social Media -->
+            <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700 card-hover">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                            <i data-lucide="share-2" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold">Social Media</div>
+                            <div class="text-green-400 text-xs">Connected via Postiz</div>
+                        </div>
+                    </div>
+                    <span class="connected text-xs px-2 py-1 rounded-full">Active</span>
+                </div>
+                <div class="space-y-2">
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xl">𝕏</span>
+                            <span class="text-sm">THRIVE BETTER LIVING</span>
+                        </div>
+                        <span class="text-green-400 text-xs">● Online</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xl">📘</span>
+                            <span class="text-sm">Mr O</span>
+                        </div>
+                        <span class="text-green-400 text-xs">● Online</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xl">📸</span>
+                            <span class="text-sm">Mr Richy</span>
+                        </div>
+                        <span class="text-green-400 text-xs">● Online</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xl">🎵</span>
+                            <span class="text-sm">Tiktok Quiz Show</span>
+                        </div>
+                        <span class="text-green-400 text-xs">● Online</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xl">📺</span>
+                            <span class="text-sm">Mr O</span>
+                        </div>
+                        <span class="text-green-400 text-xs">● Online</span>
+                    </div>
+                </div>
+                <button onclick="window.open('https://postiz-connector.vercel.app','_blank')" 
+                    class="w-full mt-4 bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg text-sm font-medium transition-all">
+                    Open Postiz Dashboard
+                </button>
+            </div>
+
+            <!-- Email -->
+            <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700 card-hover">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-red-600 rounded-lg flex items-center justify-center">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold">Gmail</div>
+                            <div class="text-green-400 text-xs">Connected via gog</div>
+                        </div>
+                    </div>
+                    <span class="connected text-xs px-2 py-1 rounded-full">Active</span>
+                </div>
+                <div class="space-y-2">
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <div>
+                            <div class="text-sm font-medium">rico4real201011@gmail.com</div>
+                            <div class="text-slate-400 text-xs">Primary • 4 unread</div>
+                        </div>
+                        <span class="text-green-400 text-xs">● Online</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <div>
+                            <div class="text-sm font-medium">smartphysiong@gmail.com</div>
+                            <div class="text-slate-400 text-xs">Secondary • Token expired</div>
+                        </div>
+                        <span class="text-yellow-400 text-xs">⚠ Re-auth needed</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-2 mt-4">
+                    <button onclick="alert('Reading emails...')" 
+                        class="bg-slate-700 hover:bg-slate-600 text-white py-2 rounded-lg text-sm transition-all">
+                        Read Inbox
+                    </button>
+                    <button onclick="alert('Compose email...')" 
+                        class="bg-slate-700 hover:bg-slate-600 text-white py-2 rounded-lg text-sm transition-all">
+                        Compose
+                    </button>
+                </div>
+            </div>
+
+            <!-- eBay -->
+            <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700 card-hover">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-blue-500 rounded-lg flex items-center justify-center">
+                            <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold">eBay Store</div>
+                            <div class="text-green-400 text-xs">Sandbox Mode</div>
+                        </div>
+                    </div>
+                    <span class="connected text-xs px-2 py-1 rounded-full">Active</span>
+                </div>
+                <div class="space-y-2">
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <span class="text-sm">Account</span>
+                        <span class="text-sm text-slate-400">EricOdo-Hermes</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <span class="text-sm">Products Listed</span>
+                        <span class="text-sm font-bold">0</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <span class="text-sm">Auto-Lister</span>
+                        <span class="text-green-400 text-sm">● Ready</span>
+                    </div>
+                </div>
+                <button onclick="window.open('https://ebay-connector.vercel.app','_blank')" 
+                    class="w-full mt-4 bg-blue-500 hover:bg-blue-600 text-white py-2 rounded-lg text-sm font-medium transition-all">
+                    Open eBay Dashboard
+                </button>
+            </div>
+
+            <!-- Websites -->
+            <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700 card-hover">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-purple-600 rounded-lg flex items-center justify-center">
+                            <i data-lucide="globe" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold">Websites</div>
+                            <div class="text-green-400 text-xs">8 Active</div>
+                        </div>
+                    </div>
+                    <span class="connected text-xs px-2 py-1 rounded-full">Live</span>
+                </div>
+                <div class="space-y-2 text-sm">
+                    <a href="https://victory-digital.vercel.app" target="_blank" class="flex items-center justify-between bg-slate-700/50 p-2 rounded-lg hover:bg-slate-700 transition-all">
+                        <span>Victory Digital</span>
+                        <span class="text-green-400 text-xs">●</span>
+                    </a>
+                    <a href="https://sejods-foundation.vercel.app" target="_blank" class="flex items-center justify-between bg-slate-700/50 p-2 rounded-lg hover:bg-slate-700 transition-all">
+                        <span>SEJODS Foundation</span>
+                        <span class="text-green-400 text-xs">●</span>
+                    </a>
+                    <a href="https://ebay-uploader.vercel.app" target="_blank" class="flex items-center justify-between bg-slate-700/50 p-2 rounded-lg hover:bg-slate-700 transition-all">
+                        <span>eBay Uploader</span>
+                        <span class="text-green-400 text-xs">●</span>
+                    </a>
+                    <a href="https://uk-car-broker.vercel.app" target="_blank" class="flex items-center justify-between bg-slate-700/50 p-2 rounded-lg hover:bg-slate-700 transition-all">
+                        <span>AutoSource UK</span>
+                        <span class="text-green-400 text-xs">●</span>
+                    </a>
+                    <a href="https://campaign-donation.vercel.app" target="_blank" class="flex items-center justify-between bg-slate-700/50 p-2 rounded-lg hover:bg-slate-700 transition-all">
+                        <span>Campaign Donation</span>
+                        <span class="text-green-400 text-xs">●</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Automation -->
+            <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700 card-hover">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-orange-600 rounded-lg flex items-center justify-center">
+                            <i data-lucide="bot" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold">Automation</div>
+                            <div class="text-green-400 text-xs">Active</div>
+                        </div>
+                    </div>
+                    <span class="connected text-xs px-2 py-1 rounded-full">Running</span>
+                </div>
+                <div class="space-y-2">
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <span class="text-sm">Postiz Auto-Poster</span>
+                        <span class="text-green-400 text-xs">● Active</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <span class="text-sm">eBay Auto-Lister</span>
+                        <span class="text-green-400 text-xs">● Ready</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <span class="text-sm">Email Integration</span>
+                        <span class="text-green-400 text-xs">● Active</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-slate-700/50 p-3 rounded-lg">
+                        <span class="text-sm">Drop Shipping Pipeline</span>
+                        <span class="text-yellow-400 text-xs">⚠ Setup needed</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700 card-hover">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-emerald-600 rounded-lg flex items-center justify-center">
+                            <i data-lucide="zap" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold">Quick Actions</div>
+                            <div class="text-slate-400 text-xs">One-click tasks</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-2">
+                    <button onclick="alert('Posting to all platforms...')" 
+                        class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-medium transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="send" class="w-4 h-4"></i>
+                        Post to All Socials
+                    </button>
+                    <button onclick="alert('Checking emails...')" 
+                        class="w-full bg-slate-700 hover:bg-slate-600 text-white py-3 rounded-lg font-medium transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="mail" class="w-4 h-4"></i>
+                        Check Emails
+                    </button>
+                    <button onclick="alert('Listing new product...')" 
+                        class="w-full bg-slate-700 hover:bg-slate-600 text-white py-3 rounded-lg font-medium transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="plus" class="w-4 h-4"></i>
+                        List eBay Product
+                    </button>
+                    <button onclick="alert('Opening analytics...')" 
+                        class="w-full bg-slate-700 hover:bg-slate-600 text-white py-3 rounded-lg font-medium transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="bar-chart" class="w-4 h-4"></i>
+                        View Analytics
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Integration Map -->
+        <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700 mb-8">
+            <h2 class="text-xl font-bold mb-4">Integration Flow</h2>
+            <div class="grid md:grid-cols-3 gap-4 text-sm">
+                <div class="bg-slate-700/50 p-4 rounded-lg">
+                    <div class="font-bold text-blue-400 mb-2">Content Pipeline</div>
+                    <div class="text-slate-400 space-y-1">
+                        <div>1. Find content (TikTok/Instagram)</div>
+                        <div>2. Download & process</div>
+                        <div>3. Add blur + @handle</div>
+                        <div>4. Post to 5 platforms</div>
+                    </div>
+                </div>
+                <div class="bg-slate-700/50 p-4 rounded-lg">
+                    <div class="font-bold text-green-400 mb-2">eCommerce Pipeline</div>
+                    <div class="text-slate-400 space-y-1">
+                        <div>1. Source from AliExpress</div>
+                        <div>2. Auto-list on eBay</div>
+                        <div>3. Manage inventory</div>
+                        <div>4. Process orders</div>
+                    </div>
+                </div>
+                <div class="bg-slate-700/50 p-4 rounded-lg">
+                    <div class="font-bold text-purple-400 mb-2">Communication</div>
+                    <div class="text-slate-400 space-y-1">
+                        <div>1. Read Gmail inboxes</div>
+                        <div>2. Auto-reply options</div>
+                        <div>3. Send marketing emails</div>
+                        <div>4. Telegram integration</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
